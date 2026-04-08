@@ -23,12 +23,12 @@ nltk
 webdataset
 accelerate
 bitsandbytes
-langchain==0.0.101
+langchain==0.2.5
 timm==0.4.12
 transformers
 fairscale==0.4.4
 pycocoevalcap
-torch==1.13.1
+torch==2.8.0
 torchvision==0.14.1
 wget==3.2
-setuptools==59.5.0
+setuptools==78.1.1
